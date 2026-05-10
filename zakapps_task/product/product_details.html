@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product_details</title>
+    <!-- style -->
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="product.css">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+    <header>
+        <div>
+            <a href="#">USD</a>
+            <a href="#"><i class="fa-solid fa-location-dot" style="color: rgb(255, 255, 255);"></i> Stores</a>
+        </div>
+        <a href="login.html">Login/Register</a>
+    </header>
+    <nav>
+        <div> <a href="../index.html"><img src="../images/abokichi.png" alt="Logo" width="200" height="50"> </a>
+        </div>
+        <div>
+            <ul class="nav-links">
+                <li class="nav-item"><a href="./products.html">Shop</a></li>
+                <li class="nav-item"><a href="#ourstore-recipe">Our Story</a></li>
+                <li class="nav-item"><a href="#ourstore-recipe">Recipes</a></li>
+                <li class="nav-item"><a href="#newsletter">Contact</a></li>
+            </ul>
+        </div>
+        <div class="nav-icons">
+            <a href="#"><i class="fa-solid fa-magnifying-glass" style="color: rgb(0, 0, 0);"></i></a>
+            <a href="#"><i class="fa-solid fa-heart" style="color: rgb(0, 0, 0);"></i> </a>
+            <a href="#">
+                <i class="fa-solid fa-cart-shopping" style="color: rgb(0, 0, 0);"></i>
+                <span id="cart-count">0</span>
+            </a>
+        </div>
+    </nav>
+    <section class="product-details">
+
+        <!-- left side -->
+
+        <div class="product-left">
+
+            <div class="main-image">
+                <img src="../images/product1.png" alt="Product" id="bigImage">
+            </div>
+
+            <div class="small-images">
+                <img src="../images/product1.png" alt="" onclick="changeImage(this)">
+                <img src="../images/product2.png" alt="" onclick="changeImage(this)">
+            </div>
+
+        </div>
+
+
+        <!-- right side -->
+
+        <div class="product-right">
+
+            <h1>OKAZU Lovers Set (230ml/12 jars)</h1>
+
+            <div class="price">
+                <span class="new-price">$135.00</span>
+                <span class="old-price">$167.88</span>
+            </div>
+
+            <div class="rating">
+                <i class="fa-solid fa-star" style="color: orange;"></i>
+                <i class="fa-solid fa-star" style="color: orange;"></i>
+                <i class="fa-solid fa-star" style="color: orange;"></i>
+                <i class="fa-solid fa-star" style="color: orange;"></i>
+                <i class="fa-solid fa-star" style="color: orange;"></i>
+
+                <span>32 Reviews</span>
+            </div>
+
+            <p class="product-text">
+                Your new cooking BFF! You can add this to virtually everything.
+                Try it on rice, burger, ramen and many more dishes.
+            </p>
+
+            <div class="product-buttons">
+                <button class="cart-btn" onclick="addToCart()">ADD TO CART</button>
+
+                <button class="buy-btn" onclick="buyNow()">BUY NOW</button>
+            </div>
+
+            <div class="wishlist">
+                <i class="fa-regular fa-heart"></i> WISHLIST
+            </div>
+
+            <div class="share">
+                <span>SHARE:</span>
+
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- description section -->
+
+    <section class="description-section">
+
+        <div class="tabs">
+
+            <a href="#description">DESCRIPTION</a>
+            <a href="#">REVIEWS</a>
+            <a href="#">VIDEOS</a>
+            <a href="#">COMMENTS</a>
+
+        </div>
+
+        <div class="description-content">
+
+            <p>
+                Your new cooking BFF! You can add this to virtually everything. Try it on rice, on meat or tofu, in your
+                burger, ramen and pretty much anything. These award winning products will have your taste buds lingering
+                for more...and potentially create an addiction.
+                Chili OKAZU is an umami-rich chili, miso, and sesame oil based condiment often eaten with rice in Japan,
+                which can also be used to top chicken, burgers, fish, eggs, potatoes, and more.
+                Use it as a marinade or as an ingredient in your own homemade salad dressing, this condiment is
+                versatile and we encourage you to experiment.
+                OKAZU gained an initial following at farmers' markets in Toronto and has been featured in The Toronto
+                Star, The National Post, Toronto Life, FoodiePages and a winner of the Foodie Pick Awards.
+
+            </p>
+
+            <br>
+
+            <p>
+                HEAT LEVEL: MILD-MEDIUM </p>
+
+            <br>
+            <p>INGREDIENTS: SUNFLOWER OIL, SESAME OIL, GARLIC, MISO PASTE (ORGANIC SOYBEANS, RICE, SALT), TAMARI SOY
+                SAUCE (NON-GMO SOYBEANS, SALT, SUGAR), SUGAR, CHILI POWDER, WHITE
+                SESAME SEEDS
+                CHILI & SPICY OKAZU CONTAINS: SESAME, SOYBEANS. MAY CONTAIN: MUSTARD.
+                CURRY OKAZU CONTAINS: SESAME, SOYBEANS, MUSTARD.</p><br>
+
+            <p>
+                CURRY OKAZU CONTAINS: SESAME, SOYBEANS, MUSTARD.
+            </p>
+
+            <p>
+                INGREDIENTS: <br>
+                PRODUCT SEPARATION IS NORMAL REFRIGERATE AFTER OPENING
+            </p>
+        </div>
+
+
+        </div>
+
+    </section>
+    <footer>
+
+        <section class="footer-main">
+            <section class="footer-links">
+                <div>
+                    <h3>LINKS</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Customer Service</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Sitemap</a></li>
+
+                    </ul>
+                </div>
+                <div>
+                    <h3>INFORMATION</h3>
+                    <ul>
+
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Refund policy</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+
+
+            </section>
+            <section class="footer-img">
+                <img src="../images/footermain_img.png" alt="Footer Logo" width="200" height="50">
+            </section>
+        </section>
+
+        <section class="social-media">
+            <section class="s_icon">
+                <a href="#"><i class="fa-brands fa-xl fa-facebook" style="color: rgb(255, 255, 255);"></i></a>
+                <a href="#"><i class="fa-brands fa-xl fa-twitter" style="color: rgb(255, 255, 255);"></i></a>
+                <a href="#"><i class="fa-brands fa-xl fa-instagram" style="color: rgb(255, 255, 255);"></i></a>
+                <a href="#"><i class="fa-brands fa-xl fa-linkedin" style="color: rgb(255, 255, 255);"></i></a>
+            </section>
+            <p>© 2021 Abokichi.</p>
+        </section>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>
